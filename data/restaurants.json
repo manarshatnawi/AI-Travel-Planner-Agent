@@ -1,0 +1,12 @@
+[
+  {
+    "name": "Ajloun Restaurant",
+    "city": "Ajloun",
+    "meal_price": 7
+  },
+  {
+    "name": "Forest Cafe",
+    "city": "Ajloun",
+    "meal_price": 10
+  }
+]

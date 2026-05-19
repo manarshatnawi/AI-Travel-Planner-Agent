@@ -1,0 +1,23 @@
+[
+  {
+    "name": "Ajloun Castle",
+    "city": "Ajloun",
+    "price": 3,
+    "duration": 2,
+    "type": "historical"
+  },
+  {
+    "name": "Ajloun Forest Reserve",
+    "city": "Ajloun",
+    "price": 5,
+    "duration": 4,
+    "type": "nature"
+  },
+  {
+    "name": "Mar Elias",
+    "city": "Ajloun",
+    "price": 2,
+    "duration": 1,
+    "type": "religious"
+  }
+]

@@ -1,0 +1,14 @@
+[
+  {
+    "name": "Ajloun Hotel",
+    "city": "Ajloun",
+    "price_per_night": 20,
+    "rating": 4.2
+  },
+  {
+    "name": "Green Forest Hotel",
+    "city": "Ajloun",
+    "price_per_night": 35,
+    "rating": 4.7
+  }
+]
